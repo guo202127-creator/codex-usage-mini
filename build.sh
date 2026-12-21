@@ -1,7 +1,7 @@
 #!/bin/bash
 set -eu
 cd "$(dirname "$0")"
-app="build/Codex Mini.app"
+app="build/Codex Usage Mini.app"
 mkdir -p "$app/Contents/MacOS" "$app/Contents/Resources"
 cp Sources/Info.plist "$app/Contents/"
 cp Sources/read.py "$app/Contents/Resources/"

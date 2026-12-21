@@ -73,7 +73,7 @@ struct Panel:View {
  VStack(alignment:.leading,spacing:14){
  HStack{
  Image(systemName:"chart.bar.fill").foregroundStyle(.teal)
- Text("Codex 用量").font(.system(size:16,weight:.semibold))
+ Text("Codex Usage Mini").font(.system(size:16,weight:.semibold))
  Spacer()
  Text(s.busy ? "刷新中…" : s.failed ? "额度读取失败" : s.time).font(.caption).foregroundStyle(.secondary)
  Button{ s.refresh() }label:{Image(systemName:"arrow.clockwise")}.disabled(s.busy).help("立即刷新")

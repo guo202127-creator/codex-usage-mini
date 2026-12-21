@@ -1,4 +1,4 @@
-# Codex Mini｜在 Mac 菜单栏查看 Codex 剩余额度和任务用量
+# Codex Usage Mini｜在 Mac 菜单栏查看 Codex 剩余额度和任务用量
 
 菜单栏显示 `68% · 82%` 时，表示你的 Codex 账号在 **5 小时窗口还剩 68%，本周还剩 82%**。每 5 分钟自动刷新，点击数字即可展开中文面板。
 
@@ -6,7 +6,7 @@
 - **哪个任务最耗费？** 切换今天、近 7 天或近 30 天，查看本机每条 Codex 对话的 Token 数和美元估价。列表按估价从高到低排列。
 - **这些用量折合多少美元？** 面板按 API 标价估算所选时段的总价和每条对话的费用。估价不代表订阅实际扣款，也无法据此精确计算单条对话消耗的订阅额度百分比。
 
-<img src="preview.png" width="376" alt="Codex Mini 面板示例，使用虚构数据">
+<img src="preview.png" width="376" alt="Codex Usage Mini 面板示例，使用虚构数据">
 
 ## 构建和启动
 
@@ -14,7 +14,7 @@
 
 ```sh
 ./build.sh
-open "build/Codex Mini.app"
+open "build/Codex Usage Mini.app"
 ```
 
 可以将构建好的应用移到“应用程序”，并在系统设置的“登录项”中添加。无需打开 CodexBar 的菜单栏界面，请保留应用本体。
